@@ -23,4 +23,4 @@ Attacking settlements can have various benefits:
 The raiding will be a turn-based system similar to X-COM (without that damned RNG!).
 
 ### Skills and Traits
-Skills are something that can be improved over time, and traits are something gained with experience.
+Skills are something that can be improved over time, and traits are something gained with experience or from events.
