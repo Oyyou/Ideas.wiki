@@ -4,7 +4,7 @@ Welcome to the Ideas wiki!
 ### Assigning Jobs
 The NPCs in the village will need work. Looking at their [skills and traits](https://github.com/Oyyou/Ideas/wiki#skills-and-traits) can help determine what job they may be best suited for.
 
-### Crafting Items
+### [Crafting Items](https://github.com/Oyyou/Ideas/wiki/Crafting)
 Items can be created using resources harvested, or by using sub-items.
 
 When crafting items - we'll have to select who we want to create the item. Each NPC will have different [skills and traits](https://github.com/Oyyou/Ideas/wiki#skills-and-traits), which can change the values of the item created.
