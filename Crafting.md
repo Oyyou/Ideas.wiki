@@ -12,10 +12,11 @@ Now of course, materials are going to be need before we can get to crafting anyt
 | Wood | Weapons | Wood cutting, |
 | Stone | Weapons | Mining, |
 | Tin | Weapons | Mining, |
+| Nickel | Weapons | Mining, |
 | Copper | Weapons | Mining, |
-| Bronze | Weapons | Crafting, |
+| Bronze | Weapons | Crafting (Copper & Tin) |
 | Iron | Weapons | Mining, |
-| Steel | Weapons | Crafting, |
+| Steel | Weapons | Crafting (Nickel & Iron) |
 | Mythril | Weapons, Jewelry  | Crafting, |
 | Silver | Jewelry | Mining, |
 | Gold | Jewelry | Mining, |
