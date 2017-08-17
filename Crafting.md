@@ -22,5 +22,6 @@ Now of course, materials are going to be need before we can get to crafting anyt
 | Gold | Jewelry | Mining, |
 | Platinum | Jewelry | Mining, |
 
-
 <sup>1</sup> There is always a chance that any material will be acquired via pillaging, or trade
+
+![Crafting Menu Flow](http://i.imgur.com/d9ZzS19.png)
