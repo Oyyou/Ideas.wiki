@@ -1,0 +1,1 @@
+Every villager has all the stats - but all of varying levels.
