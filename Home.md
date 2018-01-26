@@ -4,6 +4,9 @@ Welcome to the Ideas wiki!
 ### Assigning Jobs
 The NPCs in the village will need work. Looking at their [skills](https://github.com/Oyyou/Ideas/wiki#skills) and [traits](https://github.com/Oyyou/Ideas/wiki#traits) can help determine what job they may be best suited for.
 
+### [Building](https://github.com/Oyyou/Ideas/wiki/Building)
+Choosing what needs building, and where.
+
 ### [Crafting Items](https://github.com/Oyyou/Ideas/wiki/Crafting)
 Items can be created using resources harvested, or by using sub-items.
 
@@ -21,6 +24,9 @@ Attacking settlements can have various benefits:
 * Fun
 
 The raiding will be a turn-based system similar to X-COM (without that damned RNG!).
+
+### [Stats](https://github.com/Oyyou/Ideas/wiki/Stats)
+Stats are what define a villager, and can help with their traits/skills
 
 ### [Skills](https://github.com/Oyyou/Ideas/wiki/Skills)
 Skills are something that can be improved over time
