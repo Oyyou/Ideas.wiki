@@ -23,7 +23,7 @@ Attacking settlements can have various benefits:
 * Crushing an enemy force that's becoming too large
 * Fun
 
-The raiding will be a turn-based system similar to X-COM (without that damned RNG!).
+The raiding will be a turn-based system similar to X-COM (without that damned RNG!)
 
 ### [Stats](https://github.com/Oyyou/Ideas/wiki/Stats)
 Stats are what define a villager, and can help with their traits/skills
@@ -31,5 +31,5 @@ Stats are what define a villager, and can help with their traits/skills
 ### [Skills](https://github.com/Oyyou/Ideas/wiki/Skills)
 Skills are something that can be improved over time
 
-### Traits
-Traits are something gained with experience or from events.
+### [Traits](https://github.com/Oyyou/Ideas/wiki/Traits)
+Traits are something gained with experience or from events
